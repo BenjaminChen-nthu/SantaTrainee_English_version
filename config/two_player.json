@@ -1,0 +1,6 @@
+{
+  "race_rules": {
+    "report_hold_sec": 5.0,
+    "bgm_key": "bgm_two_player"
+  }
+}

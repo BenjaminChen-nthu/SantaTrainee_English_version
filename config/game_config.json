@@ -1,0 +1,94 @@
+{
+  "window": {
+    "width": 1280,
+    "height": 720,
+    "fps": 60,
+    "title": "Santa Trainee"
+  },
+  "transition": {
+    "duration_sec": 1.0
+  },
+  "audio_defaults": {
+    "bgm_volume": 0.6,
+    "sfx_volume": 0.8,
+    "brightness": 1.0,
+    "min_brightness": 0.3
+  },
+  "settings_ui": {
+    "button_x": 42,
+    "button_y": 42,
+    "button_radius": 26,
+    "panel_w": 540,
+    "panel_h": 460
+  },
+  "tutorial": {
+    "dim_alpha": 0.65,
+    "hand_bob_amp": 14.0,
+    "hand_bob_speed": 5.5,
+    "space_toggle_sec": 0.45
+  },
+  "title_intro": {
+    "starry_hold_sec": 3.0,
+    "pan_duration_sec": 2.0,
+    "title_line1": "SANTA",
+    "title_line2": "TRAINEE",
+    "title_start_y": -260.0,
+    "title_target_y": 145.0,
+    "title_gravity": 2200.0,
+    "title_bounce": 0.36,
+    "start_btn_x": 515.0,
+    "start_btn_y": 445.0,
+    "start_btn_w": 250.0,
+    "start_btn_h": 74.0,
+    "radar_x": 700.0,
+    "radar_y": 310.0,
+    "radar_radius": 38.0,
+    "radar_speed_rad": 2.4,
+    "elf_spawn_interval_sec": 2.2,
+    "elf_speed_min": 95.0,
+    "elf_speed_max": 165.0,
+    "elf_scale": 0.28
+  },
+  "character_select": {
+    "header_text": "Pick Hero",
+    "or_text": "OR",
+    "confirm_text": "OK",
+    "header_y": 62.0,
+    "card_w": 310.0,
+    "card_h": 400.0,
+    "card_gap": 140.0,
+    "card_y": 140.0,
+    "hover_scale": 1.06,
+    "scale_lerp_speed": 10.0,
+    "glow_pulse_speed": 4.2,
+    "glow_max_thickness": 10.0,
+    "confirm_btn_x": 520.0,
+    "confirm_btn_y": 592.0,
+    "confirm_btn_w": 240.0,
+    "confirm_btn_h": 66.0
+  },
+  "story_cutscene": {
+    "sky_scroll_speed": 115.0,
+    "sleigh_x": 640.0,
+    "sleigh_y": 215.0,
+    "sleigh_bob_amp": 12.0,
+    "sleigh_bob_speed": 2.5,
+    "sleigh_scale": 0.85,
+    "portrait_pop_speed": 7.5,
+    "left_portrait_x": 165.0,
+    "right_portrait_x": 1115.0,
+    "portrait_scale": 0.86,
+    "inactive_dim": 0.48,
+    "dialog_x": 315.0,
+    "dialog_y": 510.0,
+    "dialog_w": 650.0,
+    "dialog_h": 175.0,
+    "skip_btn_x": 1126.0,
+    "skip_btn_y": 24.0,
+    "skip_btn_w": 126.0,
+    "skip_btn_h": 44.0
+  },
+  "gameplay": {
+    "pacing_surge_speed_mult": 1.52
+  }
+}

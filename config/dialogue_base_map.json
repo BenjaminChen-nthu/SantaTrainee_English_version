@@ -1,0 +1,60 @@
+{
+  "base_intro": [
+    {
+      "speaker": "Commander Elf",
+      "text": "Welcome to North Pole Base! Everyone is warming up for gift night."
+    },
+    {
+      "speaker": "Commander Elf",
+      "text": "Your sleigh is ready! Click the lit runway 'Mission' at top-right to take off!"
+    }
+  ],
+  "base_unlock_map": [
+    {
+      "speaker": "Commander Elf",
+      "text": "Smooth flying! Great first run! The world map is lit—click 'Stages' to pick your next city!"
+    }
+  ],
+  "base_unlock_tree": [
+    {
+      "speaker": "Commander Elf",
+      "text": "The tree is glowing! Click 'Items' at bottom-right to see new unlocks!"
+    }
+  ],
+  "base_unlock_workshop": [
+    {
+      "speaker": "Commander Elf",
+      "text": "Nice new gear! Click the sleigh 'Upgrade' on the left so our mechanic can equip it!"
+    }
+  ],
+  "map_intro": [
+    {
+      "speaker": "Navigator Elf",
+      "text": "Welcome to the Route Map! Stars earned show above—use left/right arrows to view all six cities!"
+    },
+    {
+      "speaker": "Navigator Elf",
+      "text": "Click the right arrow for Stage 2, then press 'Select' to go there!"
+    }
+  ],
+  "tree_intro": [
+    {
+      "speaker": "Decorator Elf",
+      "text": "Warm up inside! This is the Miracle Tree—six holiday items hang here. Earn stars to light the Star on top!"
+    },
+    {
+      "speaker": "Decorator Elf",
+      "text": "Earn enough stars to unlock each item and light the golden ribbon! Drag the right slider to view the whole tree!"
+    }
+  ],
+  "workshop_intro": [
+    {
+      "speaker": "Mechanic Elf",
+      "text": "Welcome to the Workshop! Unlocked items are on the right—hover to inspect!"
+    },
+    {
+      "speaker": "Mechanic Elf",
+      "text": "Use the up/down arrows to pick one and click 'Select' to equip it! Press E in flight when ready to activate!"
+    }
+  ]
+}

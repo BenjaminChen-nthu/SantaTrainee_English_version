@@ -1,0 +1,85 @@
+{
+  "skill_rules": {
+    "duration_sec": 10.0,
+    "cooldown_sec": 15.0,
+    "initial_cooldown_sec": 15.0,
+    "mega_bag_capacity": 40,
+    "magnet_radius_px": 280.0,
+    "carol_ring_speed_px_sec": 560.0,
+    "carol_ring_thickness_px": 68.0,
+    "carol_ring_max_radius_px": 1550.0,
+    "mega_bag_drop_cooldown_sec": 0.15,
+    "magnet_pull_speed": 620.0
+  },
+  "items": [
+    {
+      "id": "rudolph_nose",
+      "name": "Rudolph's Nose Radar",
+      "type": "active",
+      "required_stars": 3,
+      "icon": "item_rudolph_nose",
+      "icon_grey": "item_rudolph_nose_grey",
+      "tree_x": 430,
+      "tree_y": 1560,
+      "description": "Active (10s / 15s CD): Rudolph's glowing nose draws a gift drop arc so you nail every chimney!"
+    },
+    {
+      "id": "mega_gift_bag",
+      "name": "Mega Gift Bag",
+      "type": "passive",
+      "required_stars": 6,
+      "icon": "item_mega_gift_bag",
+      "icon_grey": "item_mega_gift_bag_grey",
+      "tree_x": 850,
+      "tree_y": 1310,
+      "description": "Passive (Always On): Elf space-magic boosts gift capacity to 40 for nonstop drops!"
+    },
+    {
+      "id": "guardian_bell",
+      "name": "Guardian Bell",
+      "type": "active",
+      "required_stars": 9,
+      "icon": "item_guardian_bell",
+      "icon_grey": "item_guardian_bell_grey",
+      "tree_x": 450,
+      "tree_y": 1055,
+      "description": "Active (10s / 15s CD): Rings a sonic shield around your sleigh, blocking all obstacle damage!"
+    },
+    {
+      "id": "magnet_sock",
+      "name": "Magnet Sock",
+      "type": "active",
+      "required_stars": 12,
+      "icon": "item_magnet_sock",
+      "icon_grey": "item_magnet_sock_grey",
+      "tree_x": 830,
+      "tree_y": 800,
+      "description": "Active (10s / 15s CD): Magnetic magic curves dropped gifts right into nearby chimneys!"
+    },
+    {
+      "id": "holy_carol",
+      "name": "Holy Carol",
+      "type": "active",
+      "required_stars": 15,
+      "icon": "item_holy_carol",
+      "icon_grey": "item_holy_carol_grey",
+      "tree_x": 480,
+      "tree_y": 545,
+      "description": "Active (Burst / 15s CD): Unleashes a golden sound wave that clears all airborne hazards!"
+    },
+    {
+      "id": "christmas_heart",
+      "name": "Christmas Star",
+      "type": "special",
+      "required_stars": 18,
+      "require_all_max_stars": true,
+      "no_circle_bg": true,
+      "hide_max_star_tag": true,
+      "icon": "item_christmas_star",
+      "icon_grey": "item_christmas_star_grey",
+      "tree_x": 640,
+      "tree_y": 104,
+      "description": "Collect all stars to light the Christmas Star! Return to Base to unlock Santa & Mrs. Claus 2P Race!"
+    }
+  ]
+}

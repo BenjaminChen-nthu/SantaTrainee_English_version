@@ -1,0 +1,14 @@
+{
+  "hud_intro": [
+    {
+      "speaker": "elf",
+      "name": "Guide Elf",
+      "text": "Ready! 6 hearts show HP, top-center shows gifts left, top-right is goal progress!"
+    },
+    {
+      "speaker": "elf",
+      "name": "Guide Elf",
+      "text": "Aim for chimneys! Yellow gives 300 pts, Blue 200 pts, Red 100 pts. One gift per chimney!"
+    }
+  ]
+}

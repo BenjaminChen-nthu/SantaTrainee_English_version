@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Santa Trainee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Sniglet:wght@800&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #000000;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+    }
+    #stage-container {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #000000;
+    }
+    #game-canvas {
+      display: block;
+      width: min(100vw, calc(100vh * 16 / 9));
+      height: min(100vh, calc(100vw * 9 / 16));
+      background: #0a1224;
+      image-rendering: auto;
+      cursor: default;
+      outline: none;
+    }
+    #loading-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 40%, #162b52 0%, #091326 100%);
+      color: #ffffff;
+      z-index: 20;
+      transition: opacity 0.35s ease;
+    }
+    #loading-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .loading-title {
+      font-size: 36px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      margin-bottom: 22px;
+      text-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+    }
+    .loading-bar-wrap {
+      width: 340px;
+      max-width: 80vw;
+      height: 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      margin-bottom: 14px;
+    }
+    .loading-bar-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #ffd147, #ff6259);
+      transition: width 0.12s linear;
+    }
+    .loading-status {
+      font-size: 16px;
+      color: #cfe4ff;
+      min-height: 24px;
+    }
+    #enter-game-btn {
+      display: none;
+      margin-top: 22px;
+      padding: 15px 42px;
+      font-size: 22px;
+      font-weight: 900;
+      font-family: inherit;
+      color: #ffffff;
+      background: #eb383e;
+      border: 3px solid rgba(255, 255, 255, 0.75);
+      border-radius: 22px;
+      box-shadow: 0 6px 0 #a81c22, 0 12px 24px rgba(0, 0, 0, 0.45);
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+    #enter-game-btn:hover {
+      transform: scale(1.05);
+      background: #f5474d;
+    }
+    #enter-game-btn:active {
+      transform: translateY(3px);
+      box-shadow: 0 3px 0 #a81c22;
+    }
+    .enter-hint {
+      display: none;
+      margin-top: 12px;
+      font-size: 14px;
+      color: #9fc2eb;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage-container">
+    <canvas id="game-canvas" width="1280" height="720" tabindex="0"></canvas>
+    <div id="loading-overlay">
+      <div class="loading-title">Santa Trainee</div>
+      <div class="loading-bar-wrap" id="loading-bar-wrap">
+        <div id="loading-bar-fill" class="loading-bar-fill"></div>
+      </div>
+      <div id="loading-status" class="loading-status">Loading game assets...</div>
+      <button id="enter-game-btn" type="button">Click to Play (Sound On)</button>
+      <div id="enter-hint" class="enter-hint">Or press Space / Enter to start</div>
+    </div>
+  </div>
+  <script type="module" src="./js/main.js?v=en5"></script>
+</body>
+</html>

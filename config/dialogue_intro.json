@@ -1,0 +1,29 @@
+{
+  "lines": [
+    {
+      "speaker": "santa",
+      "name": "Santa",
+      "text": "Ho ho ho! Ready, my proud grandchild? The North Star shines bright—tonight is your final Santa Trainee test!"
+    },
+    {
+      "speaker": "trainee",
+      "name": "Trainee",
+      "text": "Whoa, the Arctic sky sparkles like diamonds! Grandpa, what if I am too slow and kids miss their gifts?"
+    },
+    {
+      "speaker": "santa",
+      "name": "Santa",
+      "text": "Silly kid, courage and magic fill Christmas Eve! Start in the North Pole, fly across Tokyo, Taipei, the Alps, London, and finish in New York!"
+    },
+    {
+      "speaker": "trainee",
+      "name": "Trainee",
+      "text": "Count on my flying! Every chimney and family will get their gift tonight!"
+    },
+    {
+      "speaker": "santa",
+      "name": "Santa",
+      "text": "Ho ho, great spirit! Ahead is North Pole Base—hold tight, landing now!"
+    }
+  ]
+}
