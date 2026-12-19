@@ -179,7 +179,7 @@ export class PreGameIntroScene {
         this.video.play().catch(() => {});
       }
     } else if (ev.type === 'keydown') {
-      if (this.ready && (ev.code === 'Space' || ev.code === 'Enter')) {
+      if (this.ready && (ev.code === 'Space' || ev.code === 'Enter' || ev.code === 'NumpadEnter')) {
         this.triggerEnterGame(ctx);
       }
     }

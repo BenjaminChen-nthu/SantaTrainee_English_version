@@ -230,7 +230,7 @@ export class GameApp {
     window.addEventListener('keydown', (e) => {
       if (!this.running) return;
       unlockOnce();
-      if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space', 'Slash'].includes(e.code)) {
+      if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space', 'Slash', 'NumpadDivide'].includes(e.code)) {
         e.preventDefault();
       }
       const isRepeat = this.keysDown.has(e.code);
@@ -341,7 +341,7 @@ export class GameApp {
     const p2Drop = down('Enter') || down('NumpadEnter');
     inp.p2DropJustPressed = p2Drop && !this.prevP2DropDown;
     this.prevP2DropDown = p2Drop;
-    const p2Skill = down('Slash');
+    const p2Skill = down('Slash') || down('NumpadDivide');
     inp.p2SkillJustPressed = p2Skill && !this.prevP2SkillDown;
     this.prevP2SkillDown = p2Skill;
   }
